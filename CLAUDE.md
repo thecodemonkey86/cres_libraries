@@ -1,0 +1,1 @@
+## Übergeordnetes git-Repository für Libaries geschrieben in der Cres-Programmiersprache
