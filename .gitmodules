@@ -1,3 +1,15 @@
 [submodule "cres_sql"]
 	path = cres_sql
 	url = https://github.com/thecodemonkey86/cres_sql
+
+[submodule "cres_gui"]
+	path = cres_gui
+	url = https://github.com/thecodemonkey86/cres_gui
+
+[submodule "cres_regex"]
+	path = cres_regex
+	url = https://github.com/thecodemonkey86/cres_regex
+
+[submodule "cres_http"]
+	path = cres_http
+	url = https://github.com/thecodemonkey86/cres_http
