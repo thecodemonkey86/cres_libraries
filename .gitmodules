@@ -13,3 +13,7 @@
 [submodule "cres_http"]
 	path = cres_http
 	url = https://github.com/thecodemonkey86/cres_http
+
+[submodule "cres_compress"]
+	path = cres_compress
+	url = https://github.com/thecodemonkey86/cres_compress
